@@ -1,0 +1,18 @@
+# --- API de gestión ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+httpx==0.27.2
+python-multipart==0.0.9
+
+# --- Cerebro conversacional ---
+anthropic==0.39.0
+rank-bm25==0.2.2
+
+# --- Pipeline de voz en tiempo real (transport WebRTC + VAD + STT + TTS) ---
+# Instala también los extras necesarios para los proveedores elegidos.
+# Verificar contra https://docs.pipecat.ai la versión más reciente antes
+# de desplegar: es un framework que evoluciona rápido.
+pipecat-ai[daily,deepgram,cartesia,silero]==0.0.53
+
+# --- Tests ---
+pytest==8.3.3
